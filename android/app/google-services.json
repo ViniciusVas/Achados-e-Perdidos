@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "165325188309",
+    "project_id": "projeto-estagio-a1395",
+    "storage_bucket": "projeto-estagio-a1395.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:165325188309:android:16b52eba22dc577475065c",
+        "android_client_info": {
+          "package_name": "com.mycompany.projetoestagioacademico"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBT99fxROBkGV6Wobr5QfgVItUhjbOaKmk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

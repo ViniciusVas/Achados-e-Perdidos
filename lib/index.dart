@@ -1,0 +1,63 @@
+// Export pages
+export '/achados_e_perdidos_un_d_f/pagina_login_o_u_cadastro/pagina_login_o_u_cadastro_widget.dart'
+    show PaginaLoginOUCadastroWidget;
+export '/achados_e_perdidos_un_d_f/pagina_cadastro_produto/pagina_cadastro_produto_widget.dart'
+    show PaginaCadastroProdutoWidget;
+export '/detalhe_itens/detalhe_item/detalhe_item_widget.dart'
+    show DetalheItemWidget;
+export '/achados_e_perdidos_un_d_f/pagina_principal/pagina_principal_widget.dart'
+    show PaginaPrincipalWidget;
+export '/achados_e_perdidos_un_d_f/pag_admi/pag_admi_widget.dart'
+    show PagAdmiWidget;
+export '/achados_e_perdidos_un_d_f/qr_code_leitor/qr_code_leitor_widget.dart'
+    show QrCodeLeitorWidget;
+export '/list_view/list_view_itens01/list_view_itens01_widget.dart'
+    show ListViewItens01Widget;
+export '/list_view/list_view_itens02/list_view_itens02_widget.dart'
+    show ListViewItens02Widget;
+export '/detalhe_itens/fone/detalhe_item_copy/detalhe_item_copy_widget.dart'
+    show DetalheItemCopyWidget;
+export '/detalhe_itens/fone/detalhe_item_copy2/detalhe_item_copy2_widget.dart'
+    show DetalheItemCopy2Widget;
+export '/detalhe_itens/garrafa/detalhe_item_copy_copy/detalhe_item_copy_copy_widget.dart'
+    show DetalheItemCopyCopyWidget;
+export '/achados_e_perdidos_un_d_f/sem_itens/sem_itens_widget.dart'
+    show SemItensWidget;
+export '/detalhe_itens/carteira/detalhe_item_copy_copy_copy/detalhe_item_copy_copy_copy_widget.dart'
+    show DetalheItemCopyCopyCopyWidget;
+export '/detalhe_itens/oculos/detalhe_item_copy_copy_copy_copy/detalhe_item_copy_copy_copy_copy_widget.dart'
+    show DetalheItemCopyCopyCopyCopyWidget;
+export '/list_view/list_view_itens03/list_view_itens03_widget.dart'
+    show ListViewItens03Widget;
+export '/list_view/list_view_itens04/list_view_itens04_widget.dart'
+    show ListViewItens04Widget;
+export '/detalhe_itens/fone/detalhe_item_copy2_copy/detalhe_item_copy2_copy_widget.dart'
+    show DetalheItemCopy2CopyWidget;
+export '/detalhe_itens/fone/detalhe_item_copy2_copy_copy/detalhe_item_copy2_copy_copy_widget.dart'
+    show DetalheItemCopy2CopyCopyWidget;
+export '/detalhe_itens/fone/detalhe_item_copy2_copy_copy_copy/detalhe_item_copy2_copy_copy_copy_widget.dart'
+    show DetalheItemCopy2CopyCopyCopyWidget;
+export '/detalhe_itens/garrafa/detalhe_itemgarrafa/detalhe_itemgarrafa_widget.dart'
+    show DetalheItemgarrafaWidget;
+export '/detalhe_itens/garrafa/detalhe_itemgarrafa_copy/detalhe_itemgarrafa_copy_widget.dart'
+    show DetalheItemgarrafaCopyWidget;
+export '/detalhe_itens/garrafa/detalhe_itemgarrafa_copy_copy/detalhe_itemgarrafa_copy_copy_widget.dart'
+    show DetalheItemgarrafaCopyCopyWidget;
+export '/detalhe_itens/garrafa/detalhe_itemgarrafa_copy_copy_copy/detalhe_itemgarrafa_copy_copy_copy_widget.dart'
+    show DetalheItemgarrafaCopyCopyCopyWidget;
+export '/detalhe_itens/garrafa/detalhe_itemgarrafa_copy_copy_copy_copy/detalhe_itemgarrafa_copy_copy_copy_copy_widget.dart'
+    show DetalheItemgarrafaCopyCopyCopyCopyWidget;
+export '/detalhe_itens/carteira/detalhe_item_carteira/detalhe_item_carteira_widget.dart'
+    show DetalheItemCarteiraWidget;
+export '/detalhe_itens/carteira/detalhe_item_carteira_copy/detalhe_item_carteira_copy_widget.dart'
+    show DetalheItemCarteiraCopyWidget;
+export '/detalhe_itens/carteira/detalhe_item_carteira_copy_copy/detalhe_item_carteira_copy_copy_widget.dart'
+    show DetalheItemCarteiraCopyCopyWidget;
+export '/detalhe_itens/oculos/detalhe_item_oculos/detalhe_item_oculos_widget.dart'
+    show DetalheItemOculosWidget;
+export '/detalhe_itens/oculos/detalhe_item_oculos_copy/detalhe_item_oculos_copy_widget.dart'
+    show DetalheItemOculosCopyWidget;
+export '/detalhe_itens/oculos/detalhe_item_oculos_copy_copy/detalhe_item_oculos_copy_copy_widget.dart'
+    show DetalheItemOculosCopyCopyWidget;
+export '/detalhe_itens/oculos/detalhe_item_oculos_copy_copy_copy/detalhe_item_oculos_copy_copy_copy_widget.dart'
+    show DetalheItemOculosCopyCopyCopyWidget;
